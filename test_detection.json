@@ -1,0 +1,59 @@
+
+[
+    {
+        "name": "person",
+        "xmin": 233,
+        "ymin": 371,
+        "xmax": 570,
+        "ymax": 998,
+        "confidence": 0.99
+    },
+    {
+        "name": "railing",
+        "xmin": 0,
+        "ymin": 726,
+        "xmax": 245,
+        "ymax": 999,
+        "confidence": 0.97
+    },
+    {
+        "name": "railing",
+        "xmin": 475,
+        "ymin": 689,
+        "xmax": 999,
+        "ymax": 999,
+        "confidence": 0.98
+    },
+    {
+        "name": "tree",
+        "xmin": 0,
+        "ymin": 0,
+        "xmax": 280,
+        "ymax": 528,
+        "confidence": 0.96
+    },
+    {
+        "name": "flowering_tree",
+        "xmin": 40,
+        "ymin": 210,
+        "xmax": 990,
+        "ymax": 900,
+        "confidence": 0.95
+    },
+    {
+        "name": "mountain",
+        "xmin": 0,
+        "ymin": 10,
+        "xmax": 999,
+        "ymax": 650,
+        "confidence": 0.99
+    },
+    {
+        "name": "sky",
+        "xmin": 0,
+        "ymin": 0,
+        "xmax": 999,
+        "ymax": 160,
+        "confidence": 0.99
+    }
+]

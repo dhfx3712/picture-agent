@@ -1,0 +1,30 @@
+
+[
+  {
+    "name": "person",
+    "category": "主体",
+    "xmin": 1800,
+    "ymin": 600,
+    "xmax": 4200,
+    "ymax": 4200,
+    "confidence": 0.96
+  },
+  {
+    "name": "ground",
+    "category": "前景",
+    "xmin": 0,
+    "ymin": 3800,
+    "xmax": 5712,
+    "ymax": 4284,
+    "confidence": 0.90
+  },
+  {
+    "name": "wall_sky",
+    "category": "背景",
+    "xmin": 0,
+    "ymin": 0,
+    "xmax": 5712,
+    "ymax": 1200,
+    "confidence": 0.88
+  }
+]

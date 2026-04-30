@@ -1,0 +1,31 @@
+name: 摄影构图智能评测
+version: 1.0.0
+description: 基于大模型主体识别+计算机视觉分析的摄影构图智能评测，输出评分、问题和修正方案，完整前后端服务
+author: OpenClaw
+license: MIT
+
+inputs:
+  - name: image_path
+    type: string
+    required: true
+    description: 待评测图片路径
+
+outputs:
+  - name: result
+    type: object
+    description: 构图评测结果，包含总分、分项得分、问题列表、修正方案
+
+handler:
+  type: python
+  entry: main.py:PhotoCompositionAgent.analyze_image
+  http_entry: app.py:app
+
+config:
+  $ref: ../config.py
+  model_config: ../model_config.py
+
+dependencies:
+  - opencv-python
+  - numpy
+  - flask
+  - openai
